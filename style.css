@@ -1,0 +1,104 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: hsl(204, 43%, 93%);
+    height: 100vh;
+    font-family: "Karla", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    background-color: #fff;
+    border-radius: 15px;
+}
+
+article {
+    padding: 40px;
+}
+
+h1 {
+    color: hsl(179, 62%, 43%);
+    font-size: 25px;
+}
+
+article p:first-of-type {
+    color: hsl(71, 73%, 54%);
+    font-weight: 700;
+}
+
+article p:nth-of-type(2), p:nth-of-type(3) {
+    color: hsl(218, 22%, 67%);
+    line-height: 0.6;
+    font-weight: 400;   
+}
+
+div.both-sections {
+    display: flex;   
+}
+
+div.subscription-left {
+    background-color: hsl(179, 62%, 43%);
+    border-bottom-left-radius: 15px;
+    padding: 40px;
+}
+
+div.subscription-left p:nth-of-type(2) {
+    color: #ffffffc0;
+}
+
+h3 {
+    margin-top: 0;
+    color: #fff;
+}
+
+span.price-monthly {
+    color: #fff;
+    font-size: 30px;
+    font-weight: 700;
+    padding-right: 10px;
+}
+
+sup {
+    color: #d6d4d4c0;
+}
+
+.sign-up {
+    display: block;
+    text-decoration: none;
+    background-color: hsl(71, 73%, 54%);
+    text-align: center;
+    padding: 10px 10px;
+    color: #fff;
+    font-size: 14px;
+    font-family: "Karla", sans-serif;
+    font-weight: 700;
+    border-radius: 5px;
+}
+
+div.why-us-right {
+    background-color: hsla(179, 62%, 43%, 0.884);
+    padding: 40px;
+    border-bottom-right-radius: 15px;
+}
+
+.why-us-right p {
+    color: #ffffffc0;
+    line-height: 0.4;
+    font-size: 16px;
+}
+
+@media(max-width:375px) {
+    body {
+        font-size: 16px;
+    }
+}
+
+@media(max-width:1440px) {
+    body {
+        font-size: 16px;
+    }
+}
